@@ -167,6 +167,10 @@ footer{
     border-radius: 10px;  
 }
 .name{
-    width: 700px;
-    height: 30px;
+    width: 45rem;
+    height: 2rem;
+}
+#message{
+    width:48rem;
+    height:8rem;
 }
